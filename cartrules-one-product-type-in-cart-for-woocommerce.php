@@ -1,6 +1,7 @@
 <?php
 /**
  * Plugin Name:          CartRules One Product Type in Cart for WooCommerce
+ * Plugin URI:           https://cartrules.com/
  * Description:          Restrict the WooCommerce cart to products of a single product type at a time.
  * Version:              1.0.0
  * Requires at least:    6.5
